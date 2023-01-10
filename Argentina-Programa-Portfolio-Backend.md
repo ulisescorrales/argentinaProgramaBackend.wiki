@@ -3,3 +3,5 @@ El deploy se encuentra disponible en https://argentinaprogramabackend-n3d0.onren
 Fue desarrollado con Spring Boot intengrando la seguridad mediante autenticación con JWT para las peticiones de modificación, eliminación y alta de nuevos objetos. Solo un usuario administrador autenticado puede crear o modificar otro usuario.
 
 Se comunica con una base de datos SQL alojada en https://www.clever-cloud.com/.
+
+El archivo application.properties se ocultó para no exponer los datos de usuario y contraseña de la base de datos.
