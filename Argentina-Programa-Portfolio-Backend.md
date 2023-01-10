@@ -5,3 +5,4 @@ Fue desarrollado con Spring Boot intengrando la seguridad mediante autenticació
 Se comunica con una base de datos SQL alojada en https://www.clever-cloud.com/.
 
 El archivo application.properties se ocultó para no exponer los datos de usuario y contraseña de la base de datos.
+![Diagrama AP](https://user-images.githubusercontent.com/95178852/211670497-ec997899-dd18-4b29-8be5-d435225a0a3e.jpg)
